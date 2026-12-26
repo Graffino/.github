@@ -26,7 +26,6 @@ reliability engineering.
 - [Graffino-Docker-Ninja](https://github.com/Graffino/Graffino-Docker-Ninja): webpack boilerplate for static and WordPress projects
 - [Custom-Post-Type-Maker](https://github.com/Graffino/Custom-Post-Type-Maker): WordPress plugin to create custom post types and taxonomies on the fly
 - [Clear-Floats-Button](https://github.com/Graffino/Clear-Floats-Button): WordPress TinyMCE clear-floats button
-- [Graffino-React-Starter-Template](https://github.com/Graffino/Graffino-React-Starter-Template): React, TypeScript and SCSS starter
 - [Tenancy](https://github.com/Graffino/Tenancy): automatic multi-tenancy for Laravel
 - More tools and apps: [graffino.com/apps](https://graffino.com/apps)
 
